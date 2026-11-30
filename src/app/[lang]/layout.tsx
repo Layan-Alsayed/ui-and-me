@@ -1,6 +1,8 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 
+import { site } from '@/shared/config/site';
+import { localizedAlternates, openGraphLocales } from '@/shared/i18n/alternates';
 import { directionOf, locales } from '@/shared/i18n/config';
 import { getDictionary, getLocale } from '@/shared/i18n/dictionaries';
 
@@ -35,12 +37,39 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = await getDictionary();
+  const locale = await getLocale();
+  const { meta } = await getDictionary(locale);
+
   return {
-    title: dict.meta.title,
-    description: dict.meta.description,
+    metadataBase: new URL(site.url),
+    applicationName: site.name,
+    title: { default: meta.title, template: `%s · ${site.name}` },
+    description: meta.description,
+    // Pages other than home override this with their own path.
+    alternates: localizedAlternates(locale),
+    openGraph: {
+      type: 'website',
+      siteName: site.name,
+      title: meta.title,
+      description: meta.description,
+      url: `/${locale}`,
+      locale: openGraphLocales[locale],
+      alternateLocale: locales.filter((other) => other !== locale).map((l) => openGraphLocales[l]),
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: meta.title,
+      description: meta.description,
+    },
   };
 }
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#f7f5f0' },
+    { media: '(prefers-color-scheme: dark)', color: '#121018' },
+  ],
+};
 
 export default async function RootLayout({ children }: LayoutProps<'/[lang]'>) {
   const locale = await getLocale();
