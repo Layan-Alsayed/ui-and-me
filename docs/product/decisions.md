@@ -32,7 +32,7 @@ Decisions made on top of [requirements.md](requirements.md). Where they differ, 
 
 ## Exhibition
 
-- **No live avatars.** Each designer has a *host avatar* that always stands at their booth. Visitors only see their own roaming avatar. Live presence may come later.
+- **No live avatars.** Each designer has a _host avatar_ that always stands at their booth. Visitors only see their own roaming avatar. Live presence may come later.
 - **Booths:** a designer's projects hang side by side with the host avatar in front. Frames show the latest **approved** version.
 - **Max 3 projects on a booth.** The designer picks them with a "Show on booth" toggle (default: the 3 most recently updated). Uploading a 4th asks "Swap one for this?".
 - **Designer Studio** (after launch): a room with all of a designer's projects, reached by a door next to their booth.
@@ -77,17 +77,17 @@ Decisions made on top of [requirements.md](requirements.md). Where they differ, 
 
 ## Visual identity — Klein Blue Gallery
 
-| Token | Light | Dark ("lights off") | Use |
-|---|---|---|---|
-| Primary | #1F3FFF | #1F3FFF | Buttons, frames, signs (white text on it) |
-| Link / blue text | #1F3FFF | #8C9BFF | Links |
-| Background | #F7F5F0 | #121018 | Page, exhibition wall |
-| Surface | #ECE8DE | #1D1B24 | Cards, panels, floor |
-| Text | #111111 | #F4F1EA | Body |
-| Muted | #5C5A55 | #A9A5B3 | Secondary text |
-| Pink accent | #FF4F8B | #FF7AA8 | Fills only, dark text on top |
-| Yellow accent | #FFD23F | #FFD23F | PRO badge, highlights; dark text on top |
-| Success / Warning / Error | #1E7F3C / #A15C00 / #C0261E | #5BD38A / #F5B544 / #FF6B60 | Error always with icon + text |
+| Token                     | Light                       | Dark ("lights off")         | Use                                       |
+| ------------------------- | --------------------------- | --------------------------- | ----------------------------------------- |
+| Primary                   | #1F3FFF                     | #1F3FFF                     | Buttons, frames, signs (white text on it) |
+| Link / blue text          | #1F3FFF                     | #8C9BFF                     | Links                                     |
+| Background                | #F7F5F0                     | #121018                     | Page, exhibition wall                     |
+| Surface                   | #ECE8DE                     | #1D1B24                     | Cards, panels, floor                      |
+| Text                      | #111111                     | #F4F1EA                     | Body                                      |
+| Muted                     | #5C5A55                     | #A9A5B3                     | Secondary text                            |
+| Pink accent               | #FF4F8B                     | #FF7AA8                     | Fills only, dark text on top              |
+| Yellow accent             | #FFD23F                     | #FFD23F                     | PRO badge, highlights; dark text on top   |
+| Success / Warning / Error | #1E7F3C / #A15C00 / #C0261E | #5BD38A / #F5B544 / #FF6B60 | Error always with icon + text             |
 
 Style: thick dark outlines, hard offset shadows (no blur), chunky rounded buttons. All text pairs ≥ 4.5:1 contrast.
 
@@ -104,7 +104,7 @@ Style: thick dark outlines, hard offset shadows (no blur), chunky rounded button
 - Arabic is right-to-left (mirrored layout, carousel and arrow keys follow reading direction), IBM Plex Sans Arabic, no letter-spacing.
 - Language switch in Settings **and** on the landing page before sign-in.
 - User content (names, summaries, taglines, notes, feedback) is shown as written, with `dir="auto"`.
-- Dates: Gregorian with Arabic month names, Western digits. *(Open: Hijri? Arabic-Indic digits?)*
+- Dates: Gregorian with Arabic month names, Western digits. _(Open: Hijri? Arabic-Indic digits?)_
 - The exhibition world is not mirrored in Arabic at launch.
 
 ## Open questions

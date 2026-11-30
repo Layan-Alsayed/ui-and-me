@@ -1,4 +1,5 @@
 # Virtual UI Design Exhibition
+
 ## Product Concept & Functional Requirements Document
 
 **Version:** 3.0  
@@ -122,21 +123,21 @@ Professional judges participate naturally in the exhibition without additional f
 
 ### 6.4 User Permissions
 
-| Function | Designer | Judge | Verified Professional Judge |
-|---|---|---|---|
-| Customize character | Yes | Yes | Yes |
-| Explore exhibition | Yes | Yes | Yes |
-| Submit projects | Yes | No | No |
-| Rate other projects | Yes | Yes | Yes |
-| Provide feedback | Yes | Yes | Yes |
-| Compare versions | Yes | Yes | Yes |
-| Design perception voting | Yes | Yes | Yes |
-| Save projects | Yes | Yes | Yes |
-| Access My Space | Yes | Yes | Yes |
-| Visit Hall of Fame | Yes | Yes | Yes |
-| Provide professional ratings | No | No | Yes |
-| Receive project feedback | Yes | No | No |
-| Access private perception reports | Yes | No | No |
+| Function                          | Designer | Judge | Verified Professional Judge |
+| --------------------------------- | -------- | ----- | --------------------------- |
+| Customize character               | Yes      | Yes   | Yes                         |
+| Explore exhibition                | Yes      | Yes   | Yes                         |
+| Submit projects                   | Yes      | No    | No                          |
+| Rate other projects               | Yes      | Yes   | Yes                         |
+| Provide feedback                  | Yes      | Yes   | Yes                         |
+| Compare versions                  | Yes      | Yes   | Yes                         |
+| Design perception voting          | Yes      | Yes   | Yes                         |
+| Save projects                     | Yes      | Yes   | Yes                         |
+| Access My Space                   | Yes      | Yes   | Yes                         |
+| Visit Hall of Fame                | Yes      | Yes   | Yes                         |
+| Provide professional ratings      | No       | No    | Yes                         |
+| Receive project feedback          | Yes      | No    | No                          |
+| Access private perception reports | Yes      | No    | No                          |
 
 Users cannot rate or provide feedback on their own projects.
 
@@ -198,17 +199,17 @@ Designers submit visual representations of their web or mobile UI projects.
 
 Each submission includes:
 
-| Information | Requirement |
-|---|---|
-| Project name | Required |
-| Project summary | Optional |
-| Project category | Required |
-| Web or mobile classification | Required |
-| UI images | Required |
-| Featured UI screen | Required |
-| Figma link | Optional |
-| Ownership confirmation | Required |
-| Watermark | Optional |
+| Information                  | Requirement |
+| ---------------------------- | ----------- |
+| Project name                 | Required    |
+| Project summary              | Optional    |
+| Project category             | Required    |
+| Web or mobile classification | Required    |
+| UI images                    | Required    |
+| Featured UI screen           | Required    |
+| Figma link                   | Optional    |
+| Ownership confirmation       | Required    |
+| Watermark                    | Optional    |
 
 Designers can upload multiple interface screens belonging to the same project.
 
@@ -323,16 +324,16 @@ Unnecessary black bars, distorted environments and miniature desktop layouts sho
 
 The exhibition remains immersive across devices, while catalogs, dashboards and project details adapt as conventional responsive website interfaces.
 
-| Element | Desktop | Mobile |
-|---|---|---|
-| Exhibition | Wide environment view | Closer environment view |
-| Camera | Character-following | Adaptive character-following |
-| Visible projects | Multiple displays | Fewer, larger displays |
-| Movement | Click and hold | Touch and hold |
-| Project inspection | Large overlay | Full-screen panel |
-| Catalog | Large overlay | Full-screen scrollable panel |
-| Dashboard | Multi-column layout | Responsive stacked layout |
-| Hall of Fame | Full podium arrangement | Individual podiums revealed through movement |
+| Element            | Desktop                 | Mobile                                       |
+| ------------------ | ----------------------- | -------------------------------------------- |
+| Exhibition         | Wide environment view   | Closer environment view                      |
+| Camera             | Character-following     | Adaptive character-following                 |
+| Visible projects   | Multiple displays       | Fewer, larger displays                       |
+| Movement           | Click and hold          | Touch and hold                               |
+| Project inspection | Large overlay           | Full-screen panel                            |
+| Catalog            | Large overlay           | Full-screen scrollable panel                 |
+| Dashboard          | Multi-column layout     | Responsive stacked layout                    |
+| Hall of Fame       | Full podium arrangement | Individual podiums revealed through movement |
 
 ## 13. Exhibition Catalog
 
@@ -397,13 +398,13 @@ Designers and Judges can evaluate other users' projects.
 
 The rating system focuses on visible design characteristics through five evaluation criteria:
 
-| Criterion | Evaluation focus |
-|---|---|
-| Visual hierarchy | Organization and prioritization of information |
-| Typography | Readability, consistency and intentional type choices |
-| Color and contrast | Effective color usage and visual distinction |
-| Layout and spacing | Alignment, composition and organization |
-| Consistency | Coherence across interface elements |
+| Criterion          | Evaluation focus                                      |
+| ------------------ | ----------------------------------------------------- |
+| Visual hierarchy   | Organization and prioritization of information        |
+| Typography         | Readability, consistency and intentional type choices |
+| Color and contrast | Effective color usage and visual distinction          |
+| Layout and spacing | Alignment, composition and organization               |
+| Consistency        | Coherence across interface elements                   |
 
 Each criterion is evaluated using a five-point rating scale.
 
@@ -599,13 +600,13 @@ Both Designers and Judges can receive notifications when previously reviewed pro
 
 The platform provides persistent access to its primary areas:
 
-| Navigation item | Purpose |
-|---|---|
-| Exhibition | Explore the virtual museum |
-| Catalog | Browse and locate projects |
-| Hall of Fame | Discover award-winning designs |
-| Activity | View notifications and updates |
-| My Space | Access the personal dashboard |
+| Navigation item | Purpose                        |
+| --------------- | ------------------------------ |
+| Exhibition      | Explore the virtual museum     |
+| Catalog         | Browse and locate projects     |
+| Hall of Fame    | Discover award-winning designs |
+| Activity        | View notifications and updates |
+| My Space        | Access the personal dashboard  |
 
 The user's customized avatar acts as the entrance to My Space.
 
@@ -744,17 +745,17 @@ Submission timestamps establish a record of submission but do not independently 
 
 The platform promotes fair evaluation through the following rules:
 
-| Risk | Platform response |
-|---|---|
-| Self-evaluation | Users cannot evaluate their own projects |
-| Duplicate voting | One evaluation per account per version |
-| Fake accounts | Email verification and activity limits |
-| Popularity bias | Existing ratings hidden before evaluation |
-| Reciprocal voting | Suspicious voting patterns flagged for review |
-| Unfair recognition | Minimum independent evaluation requirements |
+| Risk                 | Platform response                               |
+| -------------------- | ----------------------------------------------- |
+| Self-evaluation      | Users cannot evaluate their own projects        |
+| Duplicate voting     | One evaluation per account per version          |
+| Fake accounts        | Email verification and activity limits          |
+| Popularity bias      | Existing ratings hidden before evaluation       |
+| Reciprocal voting    | Suspicious voting patterns flagged for review   |
+| Unfair recognition   | Minimum independent evaluation requirements     |
 | Low-quality feedback | Guided reviews and helpful feedback recognition |
-| Rating manipulation | Repeated identical version uploads prevented |
-| Harassment | Reporting and moderation |
+| Rating manipulation  | Repeated identical version uploads prevented    |
+| Harassment           | Reporting and moderation                        |
 
 Community and professional evaluations remain distinct.
 
@@ -804,47 +805,47 @@ Administration supports the community without becoming a prominent part of the v
 
 The following targets provide an initial framework for evaluating the platform during its beta period.
 
-| Metric | Proposed target |
-|---|---|
-| Founding designers | 20–30 |
-| Professional judges | 3–5 |
-| Reviews per submitted project | At least 3 |
-| Projects receiving feedback within 72 hours | 80% |
-| Users returning within 30 days | 40% |
+| Metric                                      | Proposed target                 |
+| ------------------------------------------- | ------------------------------- |
+| Founding designers                          | 20–30                           |
+| Professional judges                         | 3–5                             |
+| Reviews per submitted project               | At least 3                      |
+| Projects receiving feedback within 72 hours | 80%                             |
+| Users returning within 30 days              | 40%                             |
 | Suggested professional reviewing commitment | Approximately 3 reviews monthly |
 
 These figures are proposed validation targets rather than established industry benchmarks.
 
 ## 33. Complete MVP Scope
 
-| Product area | Included functionality |
-|---|---|
-| Landing page | Product introduction and onboarding access |
-| Accounts | Registration, sign-in and role selection |
-| Character customization | Shapes, colors, accessories and monocles |
-| Professional verification | Manual verification and professional distinction |
-| Project submission | UI images, categories and optional Figma links |
-| Virtual exhibition | Walkable 2D museum and interactive displays |
-| Movement | Contextual directional arrow and pointing hand |
-| Mobile responsiveness | Adaptive camera and portrait/landscape support |
-| Catalog | Project previews, search, filters and instant teleportation |
-| Project inspection | Full UI screens, ratings, feedback and version history |
-| Ratings | Separate community and professional scores |
-| Feedback | Structured reviews and visible reviewer roles |
-| Design perception | Private AI-like design perception reports |
-| Version history | Preserved designs and independent feedback |
-| Comparison | Visual comparison between project versions |
-| Designer dashboard | Project management and creative development |
-| Judge dashboard | Reviewing activities and contributions |
-| Notifications | Feedback, project updates and recognition |
-| Saved projects | Personal collection of interesting designs |
-| Public profiles | Avatars, projects and achievements |
-| Monthly awards | Three Community Choice winners |
-| Hall of Fame | Winning avatars, projects, podiums and monthly archive |
-| Achievements | Basic contribution and accomplishment recognition |
-| Copyright protection | Ownership confirmation, reporting and watermarking |
-| Fairness | Voting restrictions and manipulation prevention |
-| Administration | Verification, moderation and exhibition management |
+| Product area              | Included functionality                                      |
+| ------------------------- | ----------------------------------------------------------- |
+| Landing page              | Product introduction and onboarding access                  |
+| Accounts                  | Registration, sign-in and role selection                    |
+| Character customization   | Shapes, colors, accessories and monocles                    |
+| Professional verification | Manual verification and professional distinction            |
+| Project submission        | UI images, categories and optional Figma links              |
+| Virtual exhibition        | Walkable 2D museum and interactive displays                 |
+| Movement                  | Contextual directional arrow and pointing hand              |
+| Mobile responsiveness     | Adaptive camera and portrait/landscape support              |
+| Catalog                   | Project previews, search, filters and instant teleportation |
+| Project inspection        | Full UI screens, ratings, feedback and version history      |
+| Ratings                   | Separate community and professional scores                  |
+| Feedback                  | Structured reviews and visible reviewer roles               |
+| Design perception         | Private AI-like design perception reports                   |
+| Version history           | Preserved designs and independent feedback                  |
+| Comparison                | Visual comparison between project versions                  |
+| Designer dashboard        | Project management and creative development                 |
+| Judge dashboard           | Reviewing activities and contributions                      |
+| Notifications             | Feedback, project updates and recognition                   |
+| Saved projects            | Personal collection of interesting designs                  |
+| Public profiles           | Avatars, projects and achievements                          |
+| Monthly awards            | Three Community Choice winners                              |
+| Hall of Fame              | Winning avatars, projects, podiums and monthly archive      |
+| Achievements              | Basic contribution and accomplishment recognition           |
+| Copyright protection      | Ownership confirmation, reporting and watermarking          |
+| Fairness                  | Voting restrictions and manipulation prevention             |
+| Administration            | Verification, moderation and exhibition management          |
 
 ## 34. Future Expansion
 
