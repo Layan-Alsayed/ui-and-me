@@ -45,3 +45,4 @@ next-env.d.ts
 CLAUDE.md
 CLAUDE.local.md
 AGENTS.md
+.local/
