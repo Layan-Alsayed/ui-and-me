@@ -1,26 +1,88 @@
 @import 'tailwindcss';
 
+/* Lights-off mode: the inline script in the layout sets data-mode on <html>. */
+@custom-variant dark (&:where([data-mode='dark'], [data-mode='dark'] *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #f7f5f0;
+  --surface: #ece8de;
+  --text: #111111;
+  --muted: #5c5a55;
+  --link: #1f3fff;
+  --line: #111111;
+  --success: #1e7f3c;
+  --warning: #a15c00;
+  --error: #c0261e;
+  --pink: #ff4f8b;
+  color-scheme: light;
 }
 
+[data-mode='dark'] {
+  --bg: #121018;
+  --surface: #1d1b24;
+  --text: #f4f1ea;
+  --muted: #a9a5b3;
+  --link: #8c9bff;
+  --line: #3a3645;
+  --success: #5bd38a;
+  --warning: #f5b544;
+  --error: #ff6b60;
+  --pink: #ff7aa8;
+  color-scheme: dark;
+}
+
+/* Same in both modes. */
+@theme {
+  --color-klein: #1f3fff;
+  --color-yellow: #ffd23f;
+  --font-sans: var(--font-latin), var(--font-arabic), system-ui, sans-serif;
+}
+
+/* Mode-dependent colors: bg-bg, bg-surface, text-ink, text-muted, border-line… */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-link: var(--link);
+  --color-line: var(--line);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+  --color-pink: var(--pink);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
   }
-}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* Arabic letters join; spacing them out breaks the script. */
+  :lang(ar) * {
+    letter-spacing: 0 !important;
+  }
+
+  body:lang(ar) {
+    line-height: 1.8;
+  }
+
+  /* Yellow ring with an ink inner edge, so focus stays visible on light and dark backgrounds. */
+  :focus-visible {
+    outline: 3px solid var(--color-yellow);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--text);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
 }
