@@ -5,6 +5,7 @@ import { site } from '@/shared/config/site';
 import { localizedAlternates, openGraphLocales } from '@/shared/i18n/alternates';
 import { directionOf, locales } from '@/shared/i18n/config';
 import { getDictionary, getLocale } from '@/shared/i18n/dictionaries';
+import { ModeScript } from '@/shared/ui/mode-script';
 
 import '../globals.css';
 
@@ -27,9 +28,6 @@ const plexArabic = localFont({
   variable: '--font-arabic',
   display: 'swap',
 });
-
-// Sets lights-off mode before first paint: saved choice, else the device setting.
-const modeScript = `(function(){var d=document.documentElement;try{var m=localStorage.getItem('mode');if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}d.dataset.mode=m}catch(e){try{d.dataset.mode=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(_){}}})();`;
 
 // Required with Cache Components: every root param needs at least one value.
 export function generateStaticParams() {
@@ -82,7 +80,7 @@ export default async function RootLayout({ children }: LayoutProps<'/[lang]'>) {
       suppressHydrationWarning
     >
       <head>
-        <script dangerouslySetInnerHTML={{ __html: modeScript }} />
+        <ModeScript />
       </head>
       <body className="flex min-h-full flex-col">{children}</body>
     </html>

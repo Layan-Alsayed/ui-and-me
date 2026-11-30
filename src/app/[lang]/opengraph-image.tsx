@@ -33,19 +33,11 @@ export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
 }
 
-export async function generateImageMetadata({ params }: { params: Promise<{ lang: string }> }) {
-  const { lang } = await params;
-  const locale = isLocale(lang) ? lang : 'en';
-
-  return [
-    {
-      id: 'default',
-      alt: `${site.name}: ${messages[locale].hero.title}`,
-      size,
-      contentType: 'image/png',
-    },
-  ];
-}
+// One alt text for both languages: per-language image metadata (generateImageMetadata) changes the
+// URL to /{lang}/opengraph-image/{id}, and in development that route returned empty images.
+export const alt = site.name;
+export { size };
+export const contentType = 'image/png';
 
 const INK = '#111111';
 const KLEIN = '#1f3fff';
