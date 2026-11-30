@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "UI&Me — a walkable UI design exhibition",
+    "description": "Exhibit your web and mobile interfaces in a playful 2D gallery, walk the halls as your own character, and get structured feedback that helps you improve."
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "beta": "Beta",
+    "switchLanguage": "العربية",
+    "switchLanguageLabel": "View this page in Arabic",
+    "mainNav": "Main"
+  },
+  "nav": {
+    "how": "How it works",
+    "roles": "Roles",
+    "signIn": "Sign in",
+    "start": "Start"
+  },
+  "hero": {
+    "title": "Walk in. Hang your screens. Get real feedback.",
+    "subtitle": "UI&Me is a 2D exhibition for UI design. Show your web and mobile interfaces on a gallery wall, explore other designers' work as your own character, and grow with every version.",
+    "primary": "Start exhibiting",
+    "secondary": "Explore as a judge",
+    "sceneLabel": "A gallery wall with three framed app screens, pendant lamps and a velvet rope. Three geometric characters look at the work: a pink circle wearing headphones, a yellow figure in a beret and a pink triangle with a golden monocle."
+  },
+  "how": {
+    "title": "How it works",
+    "steps": [
+      {
+        "title": "Create your character",
+        "text": "Pick a geometric shape, colors and accessories. It's how the community will recognize you."
+      },
+      {
+        "title": "Hang your screens",
+        "text": "Upload up to 10 screens per project. Your booth shows 3 projects at a time, framed on the wall."
+      },
+      {
+        "title": "Get real feedback",
+        "text": "Visitors rate your work on 5 criteria and write what works, what could be better and what they would change."
+      },
+      {
+        "title": "Improve and compare versions",
+        "text": "Upload a new version, then compare versions side by side to see how far you've come."
+      }
+    ]
+  },
+  "roles": {
+    "title": "Two ways to take part",
+    "designer": {
+      "title": "Designer",
+      "text": "Exhibit your projects on your own booth, review other designers' work and follow your progress version by version."
+    },
+    "judge": {
+      "title": "Judge",
+      "text": "Walk the exhibition and give thoughtful feedback without uploading anything. Judges wear a monocle, and verified professionals get the golden monocle."
+    }
+  },
+  "cta": {
+    "title": "Your wall is waiting",
+    "text": "Join the beta and be among the first designers on display.",
+    "button": "Get started"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "made": "Made for designers who keep improving."
+  },
+  "signUp": {
+    "title": "Sign-up opens soon",
+    "text": "We're getting the exhibition ready. Check back soon to create your character and hang your first project.",
+    "back": "Back to home"
+  },
+  "notFound": {
+    "title": "This room is empty",
+    "text": "The page you're looking for isn't on display. It may have moved, or it never existed.",
+    "back": "Back to the entrance"
+  }
+}
